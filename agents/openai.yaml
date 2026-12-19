@@ -1,0 +1,7 @@
+interface:
+  display_name: "Print Design Skill"
+  short_description: "Design guidance by material type, plus verified print delivery."
+  default_prompt: "Use $print-design-skill to design or review this print piece, or deliver it as finished spreads and clean elements."
+
+policy:
+  allow_implicit_invocation: true

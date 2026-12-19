@@ -1,11 +1,36 @@
 ---
 name: print-design-skill
-description: 平面设计、海报、画册、折页与菜单的全链路设计指导与审美评审技能。按作品应用类型（海报主视觉、画册期刊、折页单页、菜单价格表）分别提供创意方向、风格配方、构图张力、排版规范、印前检查及 InDesign/Illustrator 参数建议。当用户需要设计或点评海报、画册、折页、菜单、传单，找风格灵感或定视觉方向时使用。
+description: "平面设计、海报、画册、折页与菜单的全链路设计指导、审美评审与设计交付技能。按作品应用类型（海报主视觉、画册期刊、折页单页、菜单价格表）分别提供创意方向、风格配方、构图张力、排版规范、印前检查及 InDesign/Illustrator 参数建议；并覆盖成品交付：先定交付物与规格，把成品交付成带出血的成品跨页加可继续编辑的高清独立元素，交付后回读核对。当用户需要设计或点评海报、画册、折页、菜单、传单，找风格灵感或定视觉方向，或要求出图交付、印刷成品交付、元素拆开给我时使用。"
+argument-hint: "Describe the piece (poster, album or journal, brochure, menu or price list), its stage — design direction, review, or delivery — plus page size, spread or single-page format, source materials, and the delivery folder."
+user-invocable: true
+disable-model-invocation: false
+version: 1.1.0
+display_name: 平面设计
+display_name_en: "Print Design Skill"
+description_zh: "按作品应用类型组织的平面设计技能：海报、画册、折页、菜单分别给出创意方向、风格配方、排版底线与印前标准，可输出 InDesign/Illustrator 可执行参数；并覆盖设计交付——先定交付物与规格，把成品交付成带出血的成品跨页加可继续编辑的高清独立元素，交付后逐夹回读核对。"
+description_en: "Print design guidance, review and delivery organised by application type — posters, albums and journals, brochures, menus and price lists — each with its own creative direction, style recipes, typesetting floors and pre-press rules, plus InDesign/Illustrator-ready parameters. Also covers design delivery: settle the deliverable and specs first, hand over finished spreads with bleed plus clean high-resolution elements the user can keep editing, and verify the delivered folder by reading it back."
+examples_zh:
+  - "帮我规划一份企业宣传画册的分页大纲和风格方向"
+  - "点评这张海报的构图、层级和配色问题"
+  - "帮我把这份年夜饭菜单做成 A3 对折四页的成品，元素拆开给我，我自己在 PS 里排"
+examples_en:
+  - "Plan the flatplan and visual direction for a company brochure"
+  - "Review this poster's composition, hierarchy and colour problems"
+  - "Turn this menu into a print-ready A3 folded spread and give me the elements as separate high-res files"
+category: design
 ---
 
 # Print Design Skill
 
 按**作品应用类型**组织的平面设计与艺术指导技能。不做千篇一律的“先发散再网格”流水线，而是根据物料在真实场景中的观看与使用方式，直接匹配对应的创意重心、风格配方、排版底线与印前标准。
+
+## Conditional References
+
+按需读取，不要每次全载：
+
+- 交付印刷成品前读 [references/print-production.md](references/print-production.md)：印前参数细目基线——出血与安全区、分辨率、CMYK 与专色、黑版设定、油墨总量、纸张与开数、装订与成书部件、表面整饰、交付文件规范与中英术语速查。下文 Universal Pre-press Rules 是纲，这份是细目。
+- 定设计方向、评审构图或找版式手法时读 [references/aesthetic-notes.md](references/aesthetic-notes.md)：每日设计审美学习沉淀的版式观察，每条带证据条数；累计多日多例复现后才提炼进正文规则，单例不升格。
+
 
 ## When to Use
 
@@ -45,6 +70,18 @@ description: 平面设计、海报、画册、折页与菜单的全链路设计�
 * **出血与边距**：成品四周留足 **3mm 出血**，底图底色必须延伸出出血线；重要文字、Logo、页码距裁切线至少 **10–15mm**（中缝处适当加宽）。
 * **色彩与分辨率**：印刷文件用 **CMYK** 模式，位图不低于 **300ppi**；大面积黑底建议四色黑（如 C40 M30 Y30 K95），细小反白字/细金字警惕套印偏差。
 * **转曲与核对**：导出印刷 PDF 前确认文字转曲或嵌入字体，逐项核对可变信息（价格、人数、电话、区号、日期）。
+
+* **细目基线**：出血、黑版、纸张、装订与工艺的具体数值与术语，见 [references/print-production.md](references/print-production.md)，交付前逐项对着核查。
+
+## 交付纪律（设计定稿后，交付这样收口）
+
+* **先定交付物与规格**：动手交付前先确认用户拿文件去做什么——自己在 PS/AI 里继续排版的人，需要干净的独立元素加一张成品参考图对照，而不是只有拼死的整页；用户没要的排版文字不要替他排。页尺寸、跨页还是单页、出血、分辨率、文件格式先确认再导出；用户点名的格式不要擅自换成更重的；每张图如实报真实像素与分辨率，不拿小图冒充印刷级。
+* **成品 + 元素双份交付**：交付带出血的成品跨页、带出血的纯净底图，以及设计允许时每个元素一份高清透明底独立文件；文件按角色命名，用户拿到手能自己重组版面。
+* **从底图向外构图**：先看底图最亮、最忙的区域定重心，标题、Logo、图形顺着底图的视觉重量摆；底图焦点线把版面带偏时重做底图，不要在错的底子上反复挪元素。一张大底图按部位裁给封面、封底、内页，全册纹理同源；底图一换，所有裁切同步换。
+* **计入份数的条目同等地位**：套餐、清单里计入道数或份数的条目一律同字号、同规格进正式列表，不自作主张把收尾项缩成小字；改列表形式前先按条目数 × 行高估页面密度，太空的形式直接弃用；点线、横线只在引向行尾价格时使用，无单价不用。
+* **生成文字与图形逐字核查**：书法类大标题不走免费字体文件，走生成位图路线——用户给的位图或自生成位图转描金、透明底再合成；AI 生成的中文逐字核查字数、简繁、阅读顺序与多余文字，错一字就单字重生成拼版替换，不整词重来。图形元素第一稿只作样张，气质被否（如太温顺、太写实）就换画法方向，定版后再全册铺开。
+* **内部数据不上版面**：源文档里的成本价、内部备注绝不出现在客户成品上；价格等关键信息未确认时只出占位样张并标注待确认，确认后才替换数字做正式印刷成品。
+* **交付通道与回读核对**：成品与素材统一放用户指定的云端项目文件夹、按项目分夹（聊天附件与直达链接传大文件屡屡失败，不靠它们交付）；每一处上传后回读目标端核对文件齐全、版本最新，才算交付完成。用户删掉的元素（如二维码、预订须知）要同步从所有含它的文件里移除，包括成品参考图；本地保留全量版本历史，共享夹只留近期版时，在交付说明里讲清现行版本是哪一版。
 
 ## Output Guidelines
 

@@ -1,0 +1,8 @@
+name: "print-design-skill"
+title: "Print Design Skill"
+description: "Print design guidance and review by application type (posters, albums, brochures, menus), plus verified delivery of finished spreads and editable elements."
+category: "Creation"
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active
