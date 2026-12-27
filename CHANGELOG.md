@@ -1,5 +1,12 @@
 # Changelog
 
+## 仓库基建 — 2026-12-28（不升版本）
+
+- 新增 `scripts/build_package.py`：单技能 WorkBuddy 包构建脚本（校验 SKILL.md 的 WorkBuddy 字段与包规范，构建扁平包 dist/print-design-skill-<版本>.zip）。
+- 新增 `docs/workbuddy-rules.md`：WorkBuddy 上架规则对照表单技能版，改写自 Tealun-Dev-PDCA 的同名文档。
+- 新增 `.github/workflows/release.yml`：推送 `v*` tag 时自动校验、构建，并把 zip 附到 GitHub Release。
+- WorkBuddy 包改由仓库构建：今后发版推 tag 出 Release 附包，不再手工打包上传。
+
 ## print-design-skill 1.6.0 — 2026-12-27
 
 - SKILL.md 第 1 节（海报 / 主视觉）新增正式规则「系列构造器」（设计审美学习跨 3 天、5 条证据提炼）：多主体/多届次的系列海报与年度视觉，开工先写不变件（骨架构造或标志加母题）与可变件（主体图、主题角色、年度色、标题文字）两张清单，换主体、换届次只动可变件；字号只许用少数固定档，类别分色嵌进骨架结构使用；验收问句为把主体图抽掉后骨架还能不能一眼认出是同一系列。
