@@ -1,0 +1,30 @@
+name: release
+
+on:
+  push:
+    tags: ["v*"]
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: print-design-skill package validates
+        run: python3 scripts/build_package.py --check
+      - name: build the print-design-skill WorkBuddy package
+        run: python3 scripts/build_package.py
+      - name: create the GitHub Release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          version="${GITHUB_REF_NAME#v}"
+          gh release create "$GITHUB_REF_NAME" \
+            "dist/print-design-skill-${version}.zip" \
+            --title "print-design-skill ${version}" \
+            --generate-notes
